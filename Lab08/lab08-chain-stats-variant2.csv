@@ -1,0 +1,3 @@
+hash_function,keys,capacity,alpha,max_chain,empty_buckets,mean_chain,variance_chain
+poly_hash,2000,512,3.90625,11,6,3.90625,3.95996
+bad_hash,2000,512,3.90625,95,486,3.90625,289.34668
